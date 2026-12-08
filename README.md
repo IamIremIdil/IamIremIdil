@@ -5,7 +5,7 @@ Backend · Based in Istanbul
 <br/>
 <a href="https://instagram.com/iro.codes">@iro.codes</a> · iamiremidil@gmail.com
 </p>
-
+(instagram account in construction)
 <br/>
 
 Computer Engineering student finishing up her degree in Istanbul. Have internship experience at a logistics company dealing with RAG pipelines, backend and image processing.
