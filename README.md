@@ -17,8 +17,6 @@ Major personal projects:
 
 • [StudyNest](https://github.com/IamIremIdil/study-nest)&nbsp;
 
-• [GitboardLive](https://github.com/IamIremIdil/Gitboard-live)&nbsp;
-
 Internship projects:
 
 • bilingual RAG chatbot on n8n for my current company (Qdrant + Ollama + HyDE) for internal logistics use
