@@ -17,7 +17,7 @@ I'm a Computer Engineering student at Istanbul Okan University, graduating in 20
 ## ✦ Internship work
 
 - **Document processing pipeline:** OCR and classification for Turkish customs PDFs, returning structured JSON. Node.js, MongoDB, FastAPI, PaddleOCR, Docker.
-- **RAG support chatbot (prototype):** bilingual Turkish/English, built with n8n, Ollama, Qdrant and HyDE.
+- **RAG support chatbot (prototype):** bilingual Turkish/English. I built the n8n workflow, which uses Ollama and Qdrant.
 - **Attendance data automation:** daily transfer of gate entry records from SQL Server to MongoDB with n8n.
 
 The code belongs to the company, but I'm happy to talk through the architecture and my decisions.
